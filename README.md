@@ -98,7 +98,10 @@ Sales-Data-Analysis/
 │
 ├── output/
 │
-├── analysis.py
+├── sales_analysis.py
+├── region_states_sales.py
+├── date-time.py
+├── datainfo.py
 ├── README.md
 ├── requirements.txt
 └── .gitignore
